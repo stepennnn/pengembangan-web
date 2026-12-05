@@ -18,6 +18,12 @@
             min-height: 100vh;
         }
         
+        .container .navigasi {
+            padding: 20px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #e5e5e5;        
+        }
+
         /* HEADER */
         header {
             padding: 60px 40px;
