@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dokumentasi teknologi yang digunakan dalam pengembangan aplikasi MyTask">
+    <meta name="description" content="Pusat dokumentasi teknologi dan penjelasan tugas mata kuliah Pengembangan Aplikasi Web">
     <title>Teknologi Pengembangan Web</title>
 
     <link rel="icon" type="image/png" href="../logo-web.png">
@@ -28,227 +27,457 @@
             <span class="label">DOKUMENTASI PROYEK</span>
             <h1>Teknologi Pengembangan Web</h1>
             <p>
-                Mengenal teknologi dan tools yang digunakan dalam
-                proses pengembangan aplikasi MyTask.
+                Pusat dokumentasi teknologi, arsitektur, dan penjelasan implementasi
+                dari setiap tugas mata kuliah Pengembangan Aplikasi Web.
             </p>
+
+            <!-- Daftar Isi -->
+            <nav class="toc" aria-label="Daftar isi dokumentasi tugas">
+                <a href="#tugas-2" class="toc-link">01. MyTask (Tugas 2)</a>
+                <a href="#tugas-3" class="toc-link">02. MyPortfolio (Tugas 3)</a>
+                <a href="#tugas-4" class="toc-link">03. Tugas 4</a>
+            </nav>
         </header>
 
         <main class="content">
 
-            <!-- Pendahuluan -->
-            <section class="section">
-                <h2>Pengantar</h2>
-                <p>
-                    Dalam pengembangan aplikasi MyTask, saya menggunakan
-                    beberapa teknologi dan tools untuk membantu proses
-                    pengembangan, pengelolaan kode, serta menjalankan aplikasi.
-                    Teknologi tersebut meliputi Git, npm, TypeScript, Vite,
-                    dan Environment Variables.
-                </p>
-            </section>
-
-            <!-- Git -->
-            <section class="technology">
-                <div class="tech-icon">
-                    <i class="fa-brands fa-git-alt"></i>
+            <!-- ===================================================== -->
+            <!-- SECTION 1 — MYTASK (TUGAS 2)                          -->
+            <!-- ===================================================== -->
+            <article id="tugas-2" class="task-doc">
+                <div class="task-doc-header">
+                    <span class="task-badge">SECTION 1 &middot; TUGAS 2</span>
+                    <h2 class="task-doc-title">MyTask — Aplikasi Pengelola Tugas Kuliah</h2>
+                    <p class="task-doc-subtitle">
+                        Mengenal teknologi dan tools yang digunakan dalam proses pengembangan aplikasi MyTask.
+                    </p>
                 </div>
-                <div class="tech-content">
-                    <h2>01. Git</h2>
+
+                <!-- Pendahuluan -->
+                <section class="section">
+                    <h2>Pengantar</h2>
                     <p>
-                        Git merupakan sistem version control yang digunakan
-                        untuk mencatat dan mengelola perubahan kode selama
-                        proses pengembangan aplikasi.
+                        Dalam pengembangan aplikasi MyTask, saya menggunakan
+                        beberapa teknologi dan tools untuk membantu proses
+                        pengembangan, pengelolaan kode, serta menjalankan aplikasi.
+                        Teknologi tersebut meliputi Git, npm, TypeScript, Vite,
+                        dan Environment Variables.
                     </p>
-                    <p>
-                        Dalam proyek MyTask, Git digunakan untuk membuat
-                        branch, melakukan commit, merge, serta menyelesaikan
-                        merge conflict. GitHub juga digunakan sebagai tempat
-                        penyimpanan repository secara online dan untuk
-                        melakukan kolaborasi melalui Pull Request.
-                    </p>
-                    <div class="example">
-                        <span>Contoh perintah:</span>
-                        <code>git add .</code>
-                        <code>git commit -m "update project"</code>
-                        <code>git push origin main</code>
+                </section>
+
+                <!-- Git -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-brands fa-git-alt"></i>
                     </div>
-                </div>
-            </section>
-
-            <!-- npm -->
-            <section class="technology">
-                <div class="tech-icon">
-                    <i class="fa-brands fa-npm"></i>
-                </div>
-                <div class="tech-content">
-                    <h2>02. npm (Node Package Manager)</h2>
-                    <p>
-                        npm merupakan package manager yang digunakan untuk
-                        mengelola dependensi atau library yang dibutuhkan
-                        dalam proyek JavaScript dan TypeScript.
-                    </p>
-                    <p>
-                        Dalam proyek MyTask, npm digunakan untuk menginstal
-                        dependensi, menjalankan development server, dan
-                        melakukan proses build aplikasi.
-                    </p>
-                    <div class="example">
-                        <span>Contoh perintah:</span>
-                        <code>npm install</code>
-                        <code>npm run dev</code>
-                        <code>npm run build</code>
+                    <div class="tech-content">
+                        <h2>01. Git</h2>
+                        <p>
+                            Git merupakan sistem version control yang digunakan
+                            untuk mencatat dan mengelola perubahan kode selama
+                            proses pengembangan aplikasi.
+                        </p>
+                        <p>
+                            Dalam proyek MyTask, Git digunakan untuk membuat
+                            branch, melakukan commit, merge, serta menyelesaikan
+                            merge conflict. GitHub juga digunakan sebagai tempat
+                            penyimpanan repository secara online dan untuk
+                            melakukan kolaborasi melalui Pull Request.
+                        </p>
+                        <div class="example">
+                            <span>Contoh perintah:</span>
+                            <code>git add .</code>
+                            <code>git commit -m "update project"</code>
+                            <code>git push origin main</code>
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <!-- TypeScript -->
-            <section class="technology">
-                <div class="tech-icon">
-                    <i class="fa-brands fa-js"></i>
-                </div>
-                <div class="tech-content">
-                    <h2>03. TypeScript</h2>
-                    <p>
-                        TypeScript merupakan bahasa pemrograman yang
-                        dikembangkan berdasarkan JavaScript dengan tambahan
-                        fitur static typing. Fitur ini memungkinkan tipe data
-                        ditentukan secara eksplisit sehingga kesalahan tipe
-                        data dapat diketahui sebelum aplikasi dijalankan.
-                    </p>
-                    <p>
-                        Pada proyek MyTask, TypeScript digunakan untuk
-                        mengatur tipe data, membuat interface, menggunakan
-                        union type, serta mengelola fungsi dan data aplikasi
-                        agar kode lebih terstruktur.
-                    </p>
-                    <div class="example">
-                        <span>Contoh penggunaan:</span>
-                        <code>interface Task {
+                <!-- npm -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-brands fa-npm"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>02. npm (Node Package Manager)</h2>
+                        <p>
+                            npm merupakan package manager yang digunakan untuk
+                            mengelola dependensi atau library yang dibutuhkan
+                            dalam proyek JavaScript dan TypeScript.
+                        </p>
+                        <p>
+                            Dalam proyek MyTask, npm digunakan untuk menginstal
+                            dependensi, menjalankan development server, dan
+                            melakukan proses build aplikasi.
+                        </p>
+                        <div class="example">
+                            <span>Contoh perintah:</span>
+                            <code>npm install</code>
+                            <code>npm run dev</code>
+                            <code>npm run build</code>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TypeScript -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>03. TypeScript</h2>
+                        <p>
+                            TypeScript merupakan bahasa pemrograman yang
+                            dikembangkan berdasarkan JavaScript dengan tambahan
+                            fitur static typing. Fitur ini memungkinkan tipe data
+                            ditentukan secara eksplisit sehingga kesalahan tipe
+                            data dapat diketahui sebelum aplikasi dijalankan.
+                        </p>
+                        <p>
+                            Pada proyek MyTask, TypeScript digunakan untuk
+                            mengatur tipe data, membuat interface, menggunakan
+                            union type, serta mengelola fungsi dan data aplikasi
+                            agar kode lebih terstruktur.
+                        </p>
+                        <div class="example">
+                            <span>Contoh penggunaan:</span>
+                            <code>interface Task {
     id: number;
     title: string;
     completed: boolean;
 }</code>
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <!-- Vite -->
-            <section class="technology">
-                <div class="tech-icon">
-                    <i class="fa-solid fa-bolt"></i>
-                </div>
-                <div class="tech-content">
-                    <h2>04. Vite</h2>
-                    <p>
-                        Vite merupakan build tool yang digunakan untuk
-                        membantu proses pengembangan dan pembuatan aplikasi
-                        web. Vite menyediakan development server yang
-                        memungkinkan aplikasi dijalankan dan diperbarui
-                        dengan cepat selama proses pengembangan.
-                    </p>
-                    <p>
-                        Dalam proyek MyTask, Vite digunakan untuk menjalankan
-                        aplikasi pada lingkungan development serta melakukan
-                        proses build untuk menghasilkan file aplikasi yang
-                        siap digunakan atau dipublikasikan.
-                    </p>
-                    <div class="example">
-                        <span>Contoh perintah:</span>
-                        <code>npm run dev</code>
-                        <code>npm run build</code>
-                        <code>npm run preview</code>
+                <!-- Vite -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-bolt"></i>
                     </div>
-                </div>
-            </section>
+                    <div class="tech-content">
+                        <h2>04. Vite</h2>
+                        <p>
+                            Vite merupakan build tool yang digunakan untuk
+                            membantu proses pengembangan dan pembuatan aplikasi
+                            web. Vite menyediakan development server yang
+                            memungkinkan aplikasi dijalankan dan diperbarui
+                            dengan cepat selama proses pengembangan.
+                        </p>
+                        <p>
+                            Dalam proyek MyTask, Vite digunakan untuk menjalankan
+                            aplikasi pada lingkungan development serta melakukan
+                            proses build untuk menghasilkan file aplikasi yang
+                            siap digunakan atau dipublikasikan.
+                        </p>
+                        <div class="example">
+                            <span>Contoh perintah:</span>
+                            <code>npm run dev</code>
+                            <code>npm run build</code>
+                            <code>npm run preview</code>
+                        </div>
+                    </div>
+                </section>
 
-            <!-- Environment Variables -->
-            <section class="technology">
-                <div class="tech-icon">
-                    <i class="fa-solid fa-gear"></i>
-                </div>
-                <div class="tech-content">
-                    <h2>05. Environment Variables</h2>
-                    <p>
-                        Environment Variables merupakan variabel konfigurasi
-                        yang digunakan untuk menyimpan nilai tertentu di luar
-                        kode program utama. Penggunaannya membantu memisahkan
-                        konfigurasi aplikasi dari implementasi kode.
-                    </p>
-                    <p>
-                        Dalam proyek MyTask, Environment Variables digunakan
-                        untuk menyimpan nama aplikasi dan versi aplikasi
-                        melalui variabel VITE_APP_NAME dan VITE_APP_VERSION
-                        yang didefinisikan dalam file .env.
-                    </p>
-                    <div class="example">
-                        <span>Contoh isi file .env:</span>
-                        <code>VITE_APP_NAME=MyTask
+                <!-- Environment Variables -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-gear"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>05. Environment Variables</h2>
+                        <p>
+                            Environment Variables merupakan variabel konfigurasi
+                            yang digunakan untuk menyimpan nilai tertentu di luar
+                            kode program utama. Penggunaannya membantu memisahkan
+                            konfigurasi aplikasi dari implementasi kode.
+                        </p>
+                        <p>
+                            Dalam proyek MyTask, Environment Variables digunakan
+                            untuk menyimpan nama aplikasi dan versi aplikasi
+                            melalui variabel VITE_APP_NAME dan VITE_APP_VERSION
+                            yang didefinisikan dalam file .env.
+                        </p>
+                        <div class="example">
+                            <span>Contoh isi file .env:</span>
+                            <code>VITE_APP_NAME=MyTask
 VITE_APP_VERSION=1.0.0</code>
+                        </div>
+                        <p class="note">
+                            Catatan: Variabel dengan awalan VITE_ dapat diakses
+                            dari kode frontend dan nilainya akan disertakan dalam
+                            hasil build. Oleh karena itu, jangan menyimpan
+                            password, API key rahasia, atau informasi sensitif
+                            di dalamnya.
+                        </p>
                     </div>
-                    <p class="note">
-                        Catatan: Variabel dengan awalan VITE_ dapat diakses
-                        dari kode frontend dan nilainya akan disertakan dalam
-                        hasil build. Oleh karena itu, jangan menyimpan
-                        password, API key rahasia, atau informasi sensitif
-                        di dalamnya.
-                    </p>
-                </div>
-            </section>
+                </section>
 
-            <!-- Compiler, Transpiler, Bundler -->
-            <section class="section process-section">
-                <h2>Peran Compiler, Transpiler, dan Bundler</h2>
-                <p>
-                    Dalam proses pengembangan aplikasi, terdapat beberapa
-                    proses yang membantu mengubah dan menyiapkan kode agar
-                    dapat dijalankan oleh browser.
-                </p>
-
-                <div class="process-item">
-                    <h3>1. Compiler</h3>
+                <!-- Compiler, Transpiler, Bundler -->
+                <section class="section process-section">
+                    <h2>Peran Compiler, Transpiler, dan Bundler</h2>
                     <p>
-                        Compiler merupakan program yang memeriksa dan
-                        memproses kode sumber berdasarkan aturan bahasa
-                        pemrograman. Pada proyek ini, TypeScript Compiler
-                        (tsc) digunakan untuk melakukan pemeriksaan tipe
-                        data dan mendeteksi kesalahan pada kode TypeScript.
+                        Dalam proses pengembangan aplikasi, terdapat beberapa
+                        proses yang membantu mengubah dan menyiapkan kode agar
+                        dapat dijalankan oleh browser.
                     </p>
-                </div>
 
-                <div class="process-item">
-                    <h3>2. Transpiler</h3>
+                    <div class="process-item">
+                        <h3>1. Compiler</h3>
+                        <p>
+                            Compiler merupakan program yang memeriksa dan
+                            memproses kode sumber berdasarkan aturan bahasa
+                            pemrograman. Pada proyek ini, TypeScript Compiler
+                            (tsc) digunakan untuk melakukan pemeriksaan tipe
+                            data dan mendeteksi kesalahan pada kode TypeScript.
+                        </p>
+                    </div>
+
+                    <div class="process-item">
+                        <h3>2. Transpiler</h3>
+                        <p>
+                            Transpiler mengubah kode dari satu bentuk atau
+                            versi bahasa pemrograman ke bentuk lain yang lebih
+                            kompatibel. TypeScript ditransformasikan menjadi
+                            JavaScript agar dapat dijalankan oleh browser.
+                        </p>
+                    </div>
+
+                    <div class="process-item">
+                        <h3>3. Bundler</h3>
+                        <p>
+                            Bundler menggabungkan dan mengoptimalkan berbagai
+                            file sumber serta dependensi menjadi file hasil
+                            build yang siap digunakan. Dalam proyek ini,
+                            proses bundling dilakukan melalui Vite saat
+                            menjalankan perintah npm run build.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Kesimpulan -->
+                <section class="section conclusion">
+                    <h2>Kesimpulan</h2>
                     <p>
-                        Transpiler mengubah kode dari satu bentuk atau
-                        versi bahasa pemrograman ke bentuk lain yang lebih
-                        kompatibel. TypeScript ditransformasikan menjadi
-                        JavaScript agar dapat dijalankan oleh browser.
+                        Penggunaan Git, npm, TypeScript, Vite, dan Environment
+                        Variables membantu proses pengembangan aplikasi MyTask
+                        menjadi lebih terstruktur dan efisien. Setiap teknologi
+                        memiliki peran masing-masing, mulai dari pengelolaan
+                        versi kode, pengaturan dependensi, penulisan kode,
+                        konfigurasi aplikasi, hingga proses build.
+                    </p>
+                </section>
+            </article>
+
+            <!-- ===================================================== -->
+            <!-- SECTION 2 — MYPORTFOLIO (TUGAS 3)                     -->
+            <!-- ===================================================== -->
+            <article id="tugas-3" class="task-doc">
+                <div class="task-doc-header">
+                    <span class="task-badge">SECTION 2 &middot; TUGAS 3</span>
+                    <h2 class="task-doc-title">MyPortfolio — Website Portofolio Pribadi dengan React</h2>
+                    <p class="task-doc-subtitle">
+                        Dokumentasi arsitektur komponen React, pengelolaan state, dan fitur interaktif pada aplikasi MyPortfolio di folder <code>tugas3</code>.
                     </p>
                 </div>
 
-                <div class="process-item">
-                    <h3>3. Bundler</h3>
+                <!-- Deskripsi Aplikasi -->
+                <section class="section">
+                    <h2>Deskripsi Aplikasi</h2>
                     <p>
-                        Bundler menggabungkan dan mengoptimalkan berbagai
-                        file sumber serta dependensi menjadi file hasil
-                        build yang siap digunakan. Dalam proyek ini,
-                        proses bundling dilakukan melalui Vite saat
-                        menjalankan perintah npm run build.
+                        <strong>MyPortfolio</strong> adalah aplikasi web portofolio pribadi
+                        mahasiswa Teknik Informatika (Muhammad Rafi Ramadhan — NIM 1247050087)
+                        yang menampilkan bagian Home/Hero, About Me, Skills, Projects, Contact,
+                        dan Footer dalam satu halaman responsif bergaya minimalis monochrome.
+                        Seluruh identitas mahasiswa dan data konten dipusatkan pada satu sumber
+                        data di <code>tugas3/src/data/portfolioData.js</code> agar mudah diperbarui.
+                    </p>
+                </section>
+
+                <!-- Teknologi yang Digunakan -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>01. Teknologi yang Digunakan</h2>
+                        <p>
+                            Aplikasi MyPortfolio dibangun menggunakan <strong>React</strong>,
+                            <strong>Vite</strong> (dengan <code>@vitejs/plugin-react</code>),
+                            <strong>JavaScript (JSX)</strong>, dan <strong>CSS murni</strong>
+                            tanpa framework CSS tambahan. Konfigurasi build pada
+                            <code>tugas3/vite.config.js</code> menggunakan <code>base: './'</code>
+                            dan menghasilkan file produksi ke <code>deploy/tugas3</code> agar
+                            terintegrasi langsung dengan website utama.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Komponen React & Reusable Components -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-cubes"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>02. Komponen React &amp; Reusable Components</h2>
+                        <p>
+                            Antarmuka MyPortfolio dipecah menjadi 9 komponen React yang terpisah
+                            di dalam folder <code>tugas3/src/components/</code>, dirangkai oleh
+                            <code>App.jsx</code> sebagai komponen induk:
+                        </p>
+                        <ul class="doc-list">
+                            <li><strong>Navbar.jsx</strong> — Menampilkan tautan kembali ke beranda, brand MyPortfolio, navigasi antar-section, serta tombol toggle menu mobile.</li>
+                            <li><strong>Hero.jsx</strong> — Menampilkan identitas mahasiswa (nama, NIM, program studi), deskripsi singkat, foto profil, dan tombol aksi <em>View Projects</em> serta <em>Contact Me</em>.</li>
+                            <li><strong>About.jsx</strong> — Menampilkan deskripsi diri, ringkasan identitas, riwayat pendidikan, dan daftar minat teknologi.</li>
+                            <li><strong>Skills.jsx</strong> — Menampilkan bagian kemampuan dan merender daftar kelompok skill menggunakan <code>SkillCard</code>.</li>
+                            <li><strong>SkillCard.jsx</strong> <em>(Reusable Component)</em> — Komponen kartu yang digunakan berulang kali untuk menampilkan tiap kategori skill beserta daftar badge-nya.</li>
+                            <li><strong>Projects.jsx</strong> — Mengelola filter kategori proyek (<code>All</code>, <code>Web</code>, <code>Other</code>) dan merender daftar proyek menggunakan <code>ProjectCard</code>.</li>
+                            <li><strong>ProjectCard.jsx</strong> <em>(Reusable Component)</em> — Komponen kartu yang digunakan berulang kali untuk menampilkan judul, kategori, deskripsi, teknologi, dan tautan tiap proyek.</li>
+                            <li><strong>Contact.jsx</strong> — Menyediakan formulir kontak (nama, email, pesan) dengan validasi input dan feedback pengiriman tanpa backend.</li>
+                            <li><strong>Footer.jsx</strong> — Menampilkan informasi hak cipta beserta tautan GitHub, LinkedIn, dan Instagram.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Props -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>03. Penerapan Props</h2>
+                        <p>
+                            Data dikirim satu arah dari komponen induk (<code>App.jsx</code>) ke
+                            komponen anak menggunakan props, seperti <code>profile</code> ke
+                            <code>Hero</code>, <code>About</code>, dan <code>Footer</code>;
+                            <code>appName</code> dan <code>links</code> ke <code>Navbar</code>;
+                            <code>skillGroups</code> ke <code>Skills</code>; serta
+                            <code>projects</code> dan <code>categories</code> ke <code>Projects</code>.
+                            Selanjutnya, <code>Skills</code> meneruskan props <code>title</code>,
+                            <code>description</code>, dan <code>items</code> ke <code>SkillCard</code>,
+                            sedangkan <code>Projects</code> meneruskan objek <code>project</code> ke
+                            <code>ProjectCard</code>.
+                        </p>
+                        <div class="example">
+                            <span>Contoh pengiriman props di Projects.jsx:</span>
+                            <code>{filteredProjects.map((project) =&gt; (
+  &lt;ProjectCard key={project.id} project={project} /&gt;
+))}</code>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- State (useState) -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>04. Penerapan State (useState)</h2>
+                        <p>
+                            Hook <code>useState</code> digunakan pada beberapa komponen untuk
+                            mengelola data yang berubah akibat interaksi pengguna:
+                        </p>
+                        <ul class="doc-list">
+                            <li><strong>Navbar.jsx</strong> — <code>isMenuOpen</code> untuk membuka/menutup navigasi mobile dan <code>activeSection</code> untuk menandai menu aktif.</li>
+                            <li><strong>Projects.jsx</strong> — <code>selectedCategory</code> untuk menyimpan kategori filter proyek yang sedang dipilih (default <code>'All'</code>).</li>
+                            <li><strong>Contact.jsx</strong> — <code>formData</code> untuk menyimpan nilai input terkontrol, <code>errors</code> untuk pesan validasi per field, dan <code>submittedInfo</code> untuk status feedback setelah submit berhasil.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Event Handling -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-hand-pointer"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>05. Penerapan Event Handling</h2>
+                        <p>
+                            Interaksi pengguna ditangani menggunakan event handler React:
+                            <code>onClick</code> pada tombol toggle menu mobile, tautan navigasi,
+                            tombol filter kategori proyek, dan tombol reset feedback;
+                            <code>onChange</code> pada setiap input form kontak untuk memperbarui
+                            state secara real-time sekaligus menghapus error field yang sedang
+                            diperbaiki; serta <code>onSubmit</code> pada formulir kontak dengan
+                            <code>event.preventDefault()</code> untuk menjalankan validasi tanpa
+                            me-reload halaman.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Conditional Rendering -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>06. Penerapan Conditional Rendering</h2>
+                        <p>
+                            Tampilan menyesuaikan kondisi state dan data secara dinamis:
+                        </p>
+                        <ul class="doc-list">
+                            <li><strong>Navbar.jsx</strong> — Mengubah ikon hamburger menjadi ikon silang serta label tombol (<em>Menu</em> / <em>Tutup</em>) sesuai state <code>isMenuOpen</code>.</li>
+                            <li><strong>Projects.jsx</strong> — Menampilkan grid kartu proyek saat <code>filteredProjects.length &gt; 0</code>, atau menampilkan pesan empty state beserta tombol reset filter jika kategori kosong.</li>
+                            <li><strong>ProjectCard.jsx</strong> — Menampilkan tautan proyek apabila <code>project.link</code> tersedia, atau label status <em>Proyek Akademik</em> jika belum memiliki tautan publik.</li>
+                            <li><strong>Contact.jsx</strong> — Menampilkan pesan error di bawah masing-masing field hanya ketika terjadi kesalahan validasi, serta menampilkan kotak konfirmasi ketika <code>submittedInfo</code> terisi.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- List Rendering -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-list"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>07. Penerapan List Rendering (map &amp; key)</h2>
+                        <p>
+                            Seluruh data berbentuk array dirender secara dinamis menggunakan
+                            method <code>map()</code> disertai atribut <code>key</code> yang unik:
+                            daftar link navigasi di <code>Navbar.jsx</code>, riwayat pendidikan
+                            dan minat teknologi di <code>About.jsx</code>, kelompok dan item skill
+                            di <code>Skills.jsx</code> &amp; <code>SkillCard.jsx</code>, tombol
+                            kategori dan daftar proyek di <code>Projects.jsx</code> &amp;
+                            <code>ProjectCard.jsx</code>, serta tautan media sosial di
+                            <code>Contact.jsx</code> dan <code>Footer.jsx</code>.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Fitur Interaktif -->
+                <section class="section conclusion">
+                    <h2>Ringkasan Fitur Interaktif MyPortfolio</h2>
+                    <ul class="doc-list">
+                        <li><strong>Navigasi Section &amp; Smooth Scrolling</strong> — Memindahkan fokus halaman ke section Home, About, Skills, Projects, dan Contact dengan indikator menu aktif.</li>
+                        <li><strong>Filter Kategori Proyek</strong> — Menyaring proyek berdasarkan kategori <em>All</em>, <em>Web</em>, dan <em>Other</em> secara instan beserta jumlah proyek yang ditampilkan.</li>
+                        <li><strong>Form Contact dengan Validasi &amp; Feedback</strong> — Memvalidasi nama, format email, dan panjang pesan, menampilkan pesan error per input, serta menampilkan feedback sukses saat dikirim.</li>
+                        <li><strong>Mobile Navigation Toggle</strong> — Membuka dan menutup menu navigasi secara responsif pada layar smartphone serta otomatis menutup menu saat tautan dipilih.</li>
+                    </ul>
+                </section>
+            </article>
+
+            <!-- ===================================================== -->
+            <!-- SECTION 3 — TUGAS 4 (PLACEHOLDER)                     -->
+            <!-- ===================================================== -->
+            <article id="tugas-4" class="task-doc">
+                <div class="task-doc-header">
+                    <span class="task-badge">SECTION 3 &middot; TUGAS 4</span>
+                    <h2 class="task-doc-title">Tugas 4 — Segera Hadir</h2>
+                    <p class="task-doc-subtitle">
+                        Dokumentasi untuk Tugas 4 akan ditambahkan pada bagian ini setelah pengembangan selesai.
                     </p>
                 </div>
-            </section>
 
-            <!-- Kesimpulan -->
-            <section class="section conclusion">
-                <h2>Kesimpulan</h2>
-                <p>
-                    Penggunaan Git, npm, TypeScript, Vite, dan Environment
-                    Variables membantu proses pengembangan aplikasi MyTask
-                    menjadi lebih terstruktur dan efisien. Setiap teknologi
-                    memiliki peran masing-masing, mulai dari pengelolaan
-                    versi kode, pengaturan dependensi, penulisan kode,
-                    konfigurasi aplikasi, hingga proses build.
-                </p>
-            </section>
+                <section class="placeholder-box">
+                    <i class="fa-regular fa-clock placeholder-icon" aria-hidden="true"></i>
+                    <h3>Masih Dalam Tahap Pengerjaan</h3>
+                    <p>
+                        Aplikasi dan dokumentasi teknis untuk Tugas 4 saat ini belum tersedia.
+                        Silakan kembali lagi setelah Tugas 4 selesai dikerjakan.
+                    </p>
+                </section>
+            </article>
 
         </main>
 

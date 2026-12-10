@@ -3,6 +3,6 @@
   "name": "pengembangan-web",
   "private": true,
   "scripts": {
-    "build": "node scripts/prepare-deploy.mjs && npm --prefix tugas2 run build"
+    "build": "node scripts/prepare-deploy.mjs && npm --prefix tugas2 run build && npm --prefix tugas3 run build"
   }
 }

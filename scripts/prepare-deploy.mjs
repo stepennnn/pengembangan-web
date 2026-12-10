@@ -16,6 +16,7 @@ const excluded = new Set([
   '.vercel',
   'node_modules',
   'tugas2',
+  'tugas3',
   'deploy',
   'scripts',
   'package.json',
