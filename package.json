@@ -1,0 +1,8 @@
+
+{
+  "name": "pengembangan-web",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/prepare-deploy.mjs && npm --prefix tugas2 run build"
+  }
+}

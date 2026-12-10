@@ -1,0 +1,5 @@
+node_modules/
+deploy/
+.vercel/
+.env
+.env.local
