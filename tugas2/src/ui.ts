@@ -147,6 +147,16 @@ export class MyTaskUI {
 
     this.root.innerHTML = `
       <div class="app-shell">
+        <nav class="back-nav" aria-label="Navigasi kembali">
+          <a href="../index.html" class="back-link">
+            <svg class="back-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 8H3"></path>
+              <path d="M7.5 3.5L3 8l4.5 4.5"></path>
+            </svg>
+            Kembali ke Beranda
+          </a>
+        </nav>
+
         <header class="app-header">
           <div class="brand">
             <a href="#top" class="brand-name">${appName}</a>
