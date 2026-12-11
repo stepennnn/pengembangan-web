@@ -17,6 +17,7 @@ const excluded = new Set([
   'node_modules',
   'tugas2',
   'tugas3',
+  'tugas4',
   'deploy',
   'scripts',
   'package.json',

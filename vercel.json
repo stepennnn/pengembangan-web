@@ -1,0 +1,13 @@
+{
+  "outputDirectory": "deploy",
+  "rewrites": [
+    {
+      "source": "/tugas4",
+      "destination": "/tugas4/index.html"
+    },
+    {
+      "source": "/tugas4/((?!assets/|favicon\\.svg).*)",
+      "destination": "/tugas4/index.html"
+    }
+  ]
+}
