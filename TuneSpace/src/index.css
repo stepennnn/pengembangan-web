@@ -355,18 +355,54 @@ button:disabled {
   color: var(--text-primary);
 }
 
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+  justify-content: flex-end;
+}
+
 .navbar-search {
   display: flex;
   align-items: center;
   gap: 8px;
   width: 100%;
-  max-width: 300px;
+  max-width: 280px;
   padding: 8px 14px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: 999px;
   color: var(--text-muted);
   transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.navbar-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.navbar-home-link:hover {
+  background-color: var(--accent-soft);
+  border-color: rgba(250, 36, 60, 0.3);
+  color: var(--accent);
+}
+
+.navbar-home-label-short {
+  display: none;
 }
 
 .navbar-search:focus-within {
@@ -2258,9 +2294,26 @@ dialog.ts-dialog::backdrop {
 }
 
 @media (max-width: 640px) {
+  .navbar-right {
+    gap: 8px;
+  }
+
   .navbar-search {
-    max-width: 180px;
+    max-width: 155px;
     padding: 7px 10px;
+  }
+
+  .navbar-home-link {
+    padding: 7px 11px;
+    font-size: 0.78rem;
+  }
+
+  .navbar-home-label-full {
+    display: none;
+  }
+
+  .navbar-home-label-short {
+    display: inline;
   }
 
   .hero-section {

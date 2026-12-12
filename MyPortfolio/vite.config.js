@@ -9,7 +9,7 @@ export default defineConfig({
     open: false,
   },
   build: {
-    outDir: '../deploy/tugas3',
+    outDir: '../deploy/MyPortfolio',
     emptyOutDir: true,
   },
 });

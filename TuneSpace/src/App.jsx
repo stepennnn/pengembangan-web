@@ -28,7 +28,7 @@ function NotFoundPage() {
 export default function App() {
   return (
     <MusicProvider>
-      <BrowserRouter basename="/tugas4">
+      <BrowserRouter basename="/TuneSpace">
         <Routes>
           <Route path="/" element={<Navigate to="/app" replace />} />
           <Route path="/app" element={<MainLayout />}>

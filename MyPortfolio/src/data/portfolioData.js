@@ -98,7 +98,7 @@ export const projects = [
     description:
       'Aplikasi web manajemen tugas kuliah dengan fitur CRUD lengkap, filter status pengerjaan, statistik ringkas, dan penyimpanan lokal menggunakan localStorage.',
     technologies: ['TypeScript', 'Vite', 'HTML', 'CSS', 'localStorage'],
-    link: '../tugas2/',
+    link: '../MyTask/',
     linkLabel: 'Buka Aplikasi',
   },
   {

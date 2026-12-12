@@ -35,7 +35,7 @@
             <nav class="toc" aria-label="Daftar isi dokumentasi tugas">
                 <a href="#tugas-2" class="toc-link">01. MyTask (Tugas 2)</a>
                 <a href="#tugas-3" class="toc-link">02. MyPortfolio (Tugas 3)</a>
-                <a href="#tugas-4" class="toc-link">03. Tugas 4</a>
+                <a href="#tugas-4" class="toc-link">03. TuneSpace (Tugas 4)</a>
             </nav>
         </header>
 
@@ -277,7 +277,7 @@ VITE_APP_VERSION=1.0.0</code>
                     <span class="task-badge">SECTION 2 &middot; TUGAS 3</span>
                     <h2 class="task-doc-title">MyPortfolio — Website Portofolio Pribadi dengan React</h2>
                     <p class="task-doc-subtitle">
-                        Dokumentasi arsitektur komponen React, pengelolaan state, dan fitur interaktif pada aplikasi MyPortfolio di folder <code>tugas3</code>.
+                        Dokumentasi arsitektur komponen React, pengelolaan state, dan fitur interaktif pada aplikasi MyPortfolio di folder <code>MyPortfolio</code>.
                     </p>
                 </div>
 
@@ -290,7 +290,7 @@ VITE_APP_VERSION=1.0.0</code>
                         yang menampilkan bagian Home/Hero, About Me, Skills, Projects, Contact,
                         dan Footer dalam satu halaman responsif bergaya minimalis monochrome.
                         Seluruh identitas mahasiswa dan data konten dipusatkan pada satu sumber
-                        data di <code>tugas3/src/data/portfolioData.js</code> agar mudah diperbarui.
+                        data di <code>MyPortfolio/src/data/portfolioData.js</code> agar mudah diperbarui.
                     </p>
                 </section>
 
@@ -306,8 +306,8 @@ VITE_APP_VERSION=1.0.0</code>
                             <strong>Vite</strong> (dengan <code>@vitejs/plugin-react</code>),
                             <strong>JavaScript (JSX)</strong>, dan <strong>CSS murni</strong>
                             tanpa framework CSS tambahan. Konfigurasi build pada
-                            <code>tugas3/vite.config.js</code> menggunakan <code>base: './'</code>
-                            dan menghasilkan file produksi ke <code>deploy/tugas3</code> agar
+                            <code>MyPortfolio/vite.config.js</code> menggunakan <code>base: './'</code>
+                            dan menghasilkan file produksi ke <code>deploy/MyPortfolio</code> agar
                             terintegrasi langsung dengan website utama.
                         </p>
                     </div>
@@ -322,7 +322,7 @@ VITE_APP_VERSION=1.0.0</code>
                         <h2>02. Komponen React &amp; Reusable Components</h2>
                         <p>
                             Antarmuka MyPortfolio dipecah menjadi 9 komponen React yang terpisah
-                            di dalam folder <code>tugas3/src/components/</code>, dirangkai oleh
+                            di dalam folder <code>MyPortfolio/src/components/</code>, dirangkai oleh
                             <code>App.jsx</code> sebagai komponen induk:
                         </p>
                         <ul class="doc-list">
@@ -458,23 +458,179 @@ VITE_APP_VERSION=1.0.0</code>
             </article>
 
             <!-- ===================================================== -->
-            <!-- SECTION 3 — TUGAS 4 (PLACEHOLDER)                     -->
+            <!-- SECTION 3 — TUNESPACE (TUGAS 4)                       -->
             <!-- ===================================================== -->
             <article id="tugas-4" class="task-doc">
                 <div class="task-doc-header">
                     <span class="task-badge">SECTION 3 &middot; TUGAS 4</span>
-                    <h2 class="task-doc-title">Tugas 4 — Segera Hadir</h2>
+                    <h2 class="task-doc-title">TuneSpace — Aplikasi Katalog &amp; Eksplorasi Musik</h2>
                     <p class="task-doc-subtitle">
-                        Dokumentasi untuk Tugas 4 akan ditambahkan pada bagian ini setelah pengembangan selesai.
+                        Dokumentasi React Routing, State Management, Integrasi Apple iTunes Search API, Custom Hooks, dan arsitektur aplikasi pada folder <code>TuneSpace</code>.
                     </p>
                 </div>
 
-                <section class="placeholder-box">
-                    <i class="fa-regular fa-clock placeholder-icon" aria-hidden="true"></i>
-                    <h3>Masih Dalam Tahap Pengerjaan</h3>
+                <!-- Deskripsi Aplikasi -->
+                <section class="section">
+                    <h2>Deskripsi Aplikasi</h2>
                     <p>
-                        Aplikasi dan dokumentasi teknis untuk Tugas 4 saat ini belum tersedia.
-                        Silakan kembali lagi setelah Tugas 4 selesai dikerjakan.
+                        <strong>TuneSpace</strong> adalah aplikasi web katalog dan eksplorasi musik
+                        berdesain minimalis terinspirasi Apple Music yang dibangun menggunakan
+                        <strong>React</strong>, <strong>Vite</strong>, <strong>JavaScript</strong>,
+                        <strong>React Router DOM</strong>, <strong>Context API</strong>,
+                        <strong>Fetch API</strong>, <strong>LocalStorage</strong>, dan
+                        <strong>CSS murni</strong>. Seluruh data musik dan cuplikan audio 30 detik
+                        diambil langsung dari <strong>Apple iTunes Search API</strong> lengkap dengan
+                        atribusi <em>provided courtesy of iTunes</em> serta tautan ke halaman iTunes terkait.
+                    </p>
+                </section>
+
+                <!-- A. Routing -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>01. Routing (React Router DOM)</h2>
+                        <p>
+                            Navigasi antarhalaman pada TuneSpace menggunakan <strong>React Router DOM</strong>
+                            dengan <code>BrowserRouter</code> (<code>basename="/TuneSpace"</code>) di
+                            <code>TuneSpace/src/App.jsx</code>, sehingga perpindahan halaman berlangsung
+                            di sisi klien (<em>client-side routing</em>) tanpa reload penuh.
+                        </p>
+                        <p>
+                            Aplikasi menerapkan <strong>nested routing</strong> dengan
+                            <code>MainLayout</code> sebagai layout induk (menggunakan <code>Outlet</code>)
+                            agar <code>Sidebar</code>, <code>Navbar</code>, dan <code>MusicPlayer</code>
+                            tetap aktif saat pengguna berpindah halaman:
+                        </p>
+                        <ul class="doc-list">
+                            <li><code>/app</code> — <strong>Home</strong> (<code>Home.jsx</code>): greeting dinamis, hero spotlight, pilihan genre musik, rekomendasi lagu, lagu populer, dan koleksi album.</li>
+                            <li><code>/app/explore</code> — <strong>Explore</strong> (<code>Explore.jsx</code>): pencarian lagu/artis, filter genre, pengurutan (sorting), dan pagination.</li>
+                            <li><code>/app/library</code> — <strong>My Library</strong> (<code>Library.jsx</code>): daftar lagu favorit serta pengelolaan playlist pribadi.</li>
+                            <li><code>/app/music/:id</code> — <strong>Music Detail</strong> (<code>MusicDetail.jsx</code>): rute dengan <strong>parameter dinamis</strong> (<code>useParams</code>) untuk menampilkan detail lagu berdasarkan <code>trackId</code>.</li>
+                        </ul>
+                        <div class="example">
+                            <span>Struktur nested route di TuneSpace/src/App.jsx:</span>
+                            <code>&lt;BrowserRouter basename="/TuneSpace"&gt;
+  &lt;Routes&gt;
+    &lt;Route path="/" element={&lt;Navigate to="/app" replace /&gt;} /&gt;
+    &lt;Route path="/app" element={&lt;MainLayout /&gt;}&gt;
+      &lt;Route index element={&lt;Home /&gt;} /&gt;
+      &lt;Route path="explore" element={&lt;Explore /&gt;} /&gt;
+      &lt;Route path="music/:id" element={&lt;MusicDetail /&gt;} /&gt;
+      &lt;Route path="library" element={&lt;Library /&gt;} /&gt;
+    &lt;/Route&gt;
+  &lt;/Routes&gt;
+&lt;/BrowserRouter&gt;</code>
+                        </div>
+                        <p class="note">
+                            Untuk mendukung refresh langsung pada deep link seperti
+                            <code>/TuneSpace/app/music/:id</code> di Vercel, file <code>vercel.json</code>
+                            di root dilengkapi aturan SPA rewrite menuju <code>/TuneSpace/index.html</code>.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- B. State Management -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>02. State Management</h2>
+                        <p>
+                            Pengelolaan state di TuneSpace dibagi sesuai cakupan dan sumber datanya
+                            agar aliran data tetap terstruktur:
+                        </p>
+                        <ul class="doc-list">
+                            <li><strong>Local State (<code>useState</code>)</strong> — Mengelola interaksi komponen lokal seperti buka/tutup sidebar di <code>MainLayout.jsx</code>, input pencarian lokal, modal tambah playlist di <code>PlaylistModal.jsx</code>, serta <em>controlled form</em> pembuatan playlist lengkap dengan pesan validasi di <code>Library.jsx</code>.</li>
+                            <li><strong>Global State (Context API — <code>MusicContext</code>)</strong> — Didefinisikan di <code>TuneSpace/src/context/MusicContext.jsx</code> untuk membagikan state musik secara global, termasuk satu instance global <code>Audio</code> (<code>useRef</code>), <code>currentTrack</code>, <code>queue</code>, <code>isPlaying</code>, <code>currentTime</code>, <code>duration</code>, <code>volume</code>, <code>favorites</code>, dan <code>playlists</code> sehingga audio tetap berjalan saat berpindah halaman.</li>
+                            <li><strong>LocalStorage</strong> — Menyimpan daftar lagu favorit (<code>tunespace_favorites_v1</code>), playlist pribadi (<code>tunespace_playlists_v1</code>), serta preferensi volume (<code>tunespace_volume_v1</code>) agar data tetap bertahan setelah halaman dimuat ulang.</li>
+                            <li><strong>URL Search Parameters (<code>useSearchParams</code>)</strong> — Menyimpan kata kunci pencarian (<code>q</code>), filter genre (<code>genre</code>), pengurutan (<code>sort</code>), dan halaman aktif (<code>page</code>) pada halaman Explore, serta tab dan playlist terpilih pada halaman Library.</li>
+                            <li><strong>Server / API State</strong> — Mengelola data hasil request API, kondisi <code>isLoading</code> (skeleton <code>Loading.jsx</code>), <code>error</code> (<code>ErrorState.jsx</code> dengan tombol coba lagi), serta tampilan kondisi kosong (<em>empty state</em>).</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- C. API Integration -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-cloud-arrow-down"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>03. Integrasi Apple iTunes Search API</h2>
+                        <p>
+                            Seluruh komunikasi dengan API eksternal dipisahkan ke dalam modul
+                            <code>TuneSpace/src/services/musicService.js</code> menggunakan
+                            <strong>Fetch API</strong> bawaan browser tanpa memerlukan API key:
+                        </p>
+                        <ul class="doc-list">
+                            <li><strong>iTunes Search API</strong> (<code>https://itunes.apple.com/search</code>) — Digunakan oleh fungsi <code>searchMusic()</code> dan <code>getHomeCatalog()</code> untuk mencari lagu berdasarkan judul atau nama artis dengan parameter <code>entity=song</code>, <code>media=music</code>, dan <code>country=id</code>.</li>
+                            <li><strong>iTunes Lookup API</strong> (<code>https://itunes.apple.com/lookup</code>) — Digunakan oleh fungsi <code>getMusicById()</code> untuk mengambil detail lagu secara langsung berdasarkan <code>trackId</code> pada halaman <code>/app/music/:id</code>.</li>
+                            <li><strong>Optimasi Request</strong> — Menerapkan <code>AbortController</code> untuk membatalkan request sebelumnya saat pencarian berubah serta <em>in-memory cache</em> (TTL 5 menit) agar permintaan berulang tidak membebani API.</li>
+                            <li><strong>Penanganan Kondisi &amp; Preview Audio</strong> — Menangani state loading, error (tanpa menggantinya dengan data palsu), dan hasil kosong. Jika lagu memiliki <code>previewUrl</code>, pengguna dapat memutar cuplikan audio 30 detik melalui <code>MusicPlayer</code>; jika tidak tersedia, aplikasi menampilkan informasi bahwa preview tidak tersedia beserta tautan menuju iTunes.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- D. Custom Hooks -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>04. Custom Hooks</h2>
+                        <p>
+                            Logika yang digunakan berulang di berbagai komponen diekstrak ke dalam
+                            dua custom hooks di folder <code>TuneSpace/src/hooks/</code>:
+                        </p>
+                        <ul class="doc-list">
+                            <li><strong><code>useMusicPlayer</code></strong> (<code>hooks/useMusicPlayer.js</code>) — Membungkus <code>useContext(MusicContext)</code> disertai pemeriksaan provider agar komponen seperti <code>MusicCard</code>, <code>MusicPlayer</code>, <code>MusicDetail</code>, <code>Library</code>, <code>Sidebar</code>, dan <code>PlaylistModal</code> dapat mengakses state serta kontrol pemutar musik, favorit, dan playlist secara ringkas.</li>
+                            <li><strong><code>useDebounce</code></strong> (<code>hooks/useDebounce.js</code>) — Menunda pembaruan nilai input pencarian selama <code>450ms</code> di halaman Explore sebelum memperbarui URL query dan memanggil iTunes Search API, sehingga mencegah request berlebihan saat pengguna masih mengetik.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- E. Arsitektur & Struktur Folder -->
+                <section class="technology">
+                    <div class="tech-icon">
+                        <i class="fa-solid fa-folder-tree"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h2>05. Arsitektur Aplikasi &amp; Struktur Folder</h2>
+                        <p>
+                            Kode sumber TuneSpace disusun dengan pemisahan tanggung jawab
+                            (<em>separation of concerns</em>) antara tampilan, tata letak, halaman,
+                            state global, custom hooks, layanan API, dan fungsi utilitas:
+                        </p>
+                        <div class="example">
+                            <span>Struktur folder TuneSpace/src/:</span>
+                            <code>TuneSpace/src/
+├── components/   # Komponen reusable (Navbar, Sidebar, MusicCard, MusicPlayer, SearchBar, FilterBar, Pagination, Loading, ErrorState, PlaylistModal, Icons)
+├── layouts/      # MainLayout dengan Outlet untuk nested routing
+├── pages/        # Home, Explore, MusicDetail, Library
+├── context/      # MusicContext (global audio player, favorites, playlists)
+├── hooks/        # Custom hooks (useMusicPlayer, useDebounce)
+├── services/     # musicService (integrasi Apple iTunes Search &amp; Lookup API)
+├── utils/        # formatters (durasi, tanggal rilis, artwork fallback, greeting)
+├── App.jsx       # Konfigurasi BrowserRouter &amp; daftar route
+├── main.jsx      # Entry point React
+└── index.css     # Stylesheet CSS murni (responsif desktop, tablet, mobile)</code>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Ringkasan -->
+                <section class="section conclusion">
+                    <h2>Ringkasan Implementasi TuneSpace</h2>
+                    <p>
+                        TuneSpace memadukan React Router DOM (nested &amp; dynamic routing),
+                        pengelolaan state berlapis (Local State, Context API, LocalStorage,
+                        URL Search Params, dan API State), integrasi langsung Apple iTunes
+                        Search &amp; Lookup API melalui layer <code>services</code>, serta
+                        custom hooks dalam arsitektur folder yang terorganisasi. Aplikasi
+                        dikonfigurasi dengan Vite <code>base: '/TuneSpace/'</code> dan output build
+                        ke <code>deploy/TuneSpace</code> agar terintegrasi penuh dengan website utama.
                     </p>
                 </section>
             </article>
